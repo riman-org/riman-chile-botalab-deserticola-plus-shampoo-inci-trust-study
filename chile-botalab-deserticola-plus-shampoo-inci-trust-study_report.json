@@ -862,5 +862,9 @@
       ],
       "conclusion": "En conclusion, le Shampoing Deserticola Plus de BOTALAB démontre une performance de formulation robuste adaptée aux microclimats difficiles du Chili, comme en témoigne une note Top-2 Box de 93.5 % pour sa base de tensioactifs végans. Cependant, l'étude révèle une profonde crise de confiance concernant la transparence réglementaire, seuls 16.0 % des consommateurs faisant confiance à l'exactitude de la liste INCI descendante. Cette déconnexion est exacerbée par une certification végane ambiguë et des perceptions de prix élevés par ml. Pour une croissance durable sur le marché chilien, il est impératif de passer d'une confiance implicite à une vérification explicite. En priorisant les audits par laboratoires tiers, en clarifiant les qualifications véganes et en habilitant les partenaires B2B avec une formation spécialisée sur les brevets, RIMAN peut atténuer la stagnation actuelle du NPS (Score Net 0.0) et établir Deserticola Plus comme un leader définitif dans les soins capillaires scientifiquement transparents et adaptés au climat."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
